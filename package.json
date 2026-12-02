@@ -54,7 +54,7 @@
     "test": "node --test --experimental-strip-types test/*.test.ts"
   },
   "dependencies": {
-    "tar": "^7.5.10",
+    "tar": "^8.0.2",
     "yaml": "^2.8.1"
   },
   "peerDependencies": {
